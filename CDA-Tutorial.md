@@ -1,5 +1,4 @@
 <div class="wikidoc">
-<h1>&nbsp;</h1>
 <h1>Everest CDA Tutorial &ndash; Part 1 &ndash; The Header</h1>
 <p>We&rsquo;ve been getting a lot of requests from our user community regarding the creation of CDA documents in Everest lately. This has been a tutorial that I&rsquo;ve been meaning to write for quite some time however never seemed to get a chance to sit down
  and put pen to paper (err keyboard to screen).</p>
